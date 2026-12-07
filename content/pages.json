@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "pg-1",
+    "path": "/home",
+    "type": "page",
+    "title": "Home",
+    "seoTitle": "Leaking Shower Repairs Sydney | Licensed, Written Warranty",
+    "seoDescription": "Leaking shower repairs across Sydney, often without removing tiles. Licensed technicians, fixed on-site quotes and a written warranty. Call 1300 461 191.",
+    "layout": "mockup",
+    "headerPartId": "header-1",
+    "footerPartId": "footer-1",
+    "status": "draft",
+    "updatedAt": "2026-12-07T23:34:57.061Z",
+    "updatedBy": "derek",
+    "createdAt": "2026-12-07T23:34:57.061Z",
+    "createdBy": "derek"
+  }
+]
