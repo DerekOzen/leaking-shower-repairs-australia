@@ -369,8 +369,10 @@
     "status": "published",
     "createdAt": "2026-12-08T20:26:41.630Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-08T20:28:40.559Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-08T22:19:08.832Z",
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/technician-balcony-membrane-about.webp",
+    "featuredImageAlt": "A member of the team applying membrane on a balcony job"
   },
   {
     "id": "pg-37",
