@@ -1720,8 +1720,10 @@
     "status": "published",
     "createdAt": "2026-12-08T21:16:18.116Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-08T21:29:49.288Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-08T22:25:50.631Z",
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/new-bathroom-large-wall-tiles.webp",
+    "featuredImageAlt": "New bathroom with large wall tiles and a terrazzo-look floor"
   },
   {
     "id": "pg-132",
