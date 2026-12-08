@@ -157,8 +157,10 @@
     "status": "published",
     "createdAt": "2026-12-07T23:35:51.325Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-07T23:36:06.955Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-08T22:30:39.496Z",
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/grey-shower-floor-grout-silicone-corner.webp",
+    "featuredImageAlt": "Shower floor corner showing the grout lines and the silicone joint where the floor meets the wall"
   },
   {
     "id": "pg-10",
