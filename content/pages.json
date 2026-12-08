@@ -633,8 +633,10 @@
     "status": "published",
     "createdAt": "2026-12-08T20:28:21.480Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-08T20:28:40.559Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-08T22:20:45.184Z",
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/older-shower-floor-square-tiles-wide.webp",
+    "featuredImageAlt": "Older shower recess with square floor tiles and a centre waste"
   },
   {
     "id": "pg-52",
