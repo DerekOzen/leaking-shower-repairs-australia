@@ -335,5 +335,21 @@
     "createdBy": "derek",
     "updatedAt": "2026-12-07T23:52:04.398Z",
     "updatedBy": "derek"
+  },
+  {
+    "id": "pg-22",
+    "path": "/thank-you",
+    "type": "page",
+    "title": "Lsr Thank You Body Inline",
+    "seoTitle": "Lsr Thank You Body Inline",
+    "seoDescription": "",
+    "layout": "mockup",
+    "headerPartId": "header-1",
+    "footerPartId": "footer-1",
+    "status": "draft",
+    "createdAt": "2026-12-08T01:15:25.590Z",
+    "createdBy": "joshua",
+    "updatedAt": "2026-12-08T01:15:25.590Z",
+    "updatedBy": "joshua"
   }
 ]
