@@ -315,8 +315,10 @@
     "status": "published",
     "createdAt": "2026-12-07T23:51:52.450Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-07T23:52:04.398Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-08T22:28:51.510Z",
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/membrane-shower-base-beside-screen.webp",
+    "featuredImageAlt": "New membrane on a shower base beside the glass screen"
   },
   {
     "id": "pg-19",
