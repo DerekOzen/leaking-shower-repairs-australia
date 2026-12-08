@@ -67,8 +67,10 @@
     "status": "published",
     "createdAt": "2026-12-07T23:35:51.325Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-07T23:46:22.371Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-08T22:26:13.111Z",
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/older-shower-white-wall-tiles-hob.webp",
+    "featuredImageAlt": "Older style shower with white wall tiles, a tiled hob and a beige floor"
   },
   {
     "id": "pg-5",
