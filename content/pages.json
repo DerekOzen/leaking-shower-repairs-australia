@@ -10,11 +10,13 @@
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
     "status": "published",
-    "updatedAt": "2026-12-07T23:35:10.007Z",
+    "updatedAt": "2026-12-08T22:19:01.083Z",
     "updatedBy": "derek",
     "createdAt": "2026-12-07T23:34:57.061Z",
     "createdBy": "derek",
-    "isHome": true
+    "isHome": true,
+    "featuredImage": "/uploads/renovated-bathroom-frameless-shower-vanity.webp",
+    "featuredImageAlt": "Renovated bathroom with a frameless shower screen, rail shower and timber vanity"
   },
   {
     "id": "pg-2",
