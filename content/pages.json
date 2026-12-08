@@ -413,8 +413,10 @@
     "status": "published",
     "createdAt": "2026-12-08T20:26:41.630Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-08T20:28:40.559Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-08T22:20:02.568Z",
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/renovated-bathroom-vanity-shower.webp",
+    "featuredImageAlt": "Renovated bathroom with a timber vanity, round mirror and frameless shower"
   },
   {
     "id": "pg-39",
