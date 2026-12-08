@@ -1382,8 +1382,10 @@
     "status": "published",
     "createdAt": "2026-12-08T21:15:46.675Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-08T21:29:49.288Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-08T22:24:24.281Z",
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/membrane-shower-base-octagon-walls.webp",
+    "featuredImageAlt": "Membrane on a shower base below octagon patterned wall tiles"
   },
   {
     "id": "pg-113",
