@@ -1723,7 +1723,7 @@
   },
   {
     "id": "pg-108",
-    "path": "/nsw-leaking-shower-repairs-alexandria",
+    "path": "/nsw/leaking-shower-repairs-alexandria",
     "type": "location",
     "title": "Leaking Shower Repairs Alexandria | Units and Warehouses",
     "seoTitle": "Leaking Shower Repairs Alexandria | Units and Warehouses",
@@ -1731,10 +1731,10 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-08T21:15:46.675Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-08T21:15:46.675Z",
+    "updatedAt": "2026-12-08T21:17:47.857Z",
     "updatedBy": "derek"
   },
   {
