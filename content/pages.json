@@ -179,8 +179,10 @@
     "status": "published",
     "createdAt": "2026-12-07T23:51:52.450Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-07T23:52:04.398Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-08T22:19:48.803Z",
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/blue-grey-bathroom-floor-regrouted.webp",
+    "featuredImageAlt": "Blue-grey bathroom floor tiles after regrouting"
   },
   {
     "id": "pg-12",
