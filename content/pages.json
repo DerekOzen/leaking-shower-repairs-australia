@@ -619,8 +619,10 @@
     "status": "published",
     "createdAt": "2026-12-08T20:26:41.630Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-08T20:28:40.559Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-08T22:29:40.626Z",
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/marble-look-tiled-wet-room.webp",
+    "featuredImageAlt": "Marble-look wall and floor tiling in a wet room with stone basins"
   },
   {
     "id": "pg-49",
