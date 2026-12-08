@@ -733,8 +733,10 @@
     "status": "published",
     "createdAt": "2026-12-08T20:28:21.480Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-08T20:28:40.559Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-08T22:23:10.807Z",
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/large-tile-shower-floor-strip-drain-wide.webp",
+    "featuredImageAlt": "Shower floor with large format tiles and a strip drain along the wall"
   },
   {
     "id": "pg-57",
