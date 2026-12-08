@@ -1,0 +1,415 @@
+{
+  "batches": [
+    {
+      "batchId": "csg-mxf61drd-f0ja",
+      "at": "2026-12-08T20:42:42.025Z",
+      "count": 101,
+      "changes": [
+        {
+          "path": "/",
+          "newRecordId": "SCHEMA-LSR-001"
+        },
+        {
+          "path": "/shower-sealing-caulking",
+          "newRecordId": "SCHEMA-LSR-002"
+        },
+        {
+          "path": "/shower-regrouting",
+          "newRecordId": "SCHEMA-LSR-003"
+        },
+        {
+          "path": "/tile-repairs",
+          "newRecordId": "SCHEMA-LSR-004"
+        },
+        {
+          "path": "/why-does-my-shower-keep-leaking-after-regrouting",
+          "newRecordId": "SCHEMA-LSR-005"
+        },
+        {
+          "path": "/are-diy-shower-leak-repairs-effective-or-risky",
+          "newRecordId": "SCHEMA-LSR-006"
+        },
+        {
+          "path": "/nsw/leaking-shower-repairs-sydney-cbd",
+          "newRecordId": "SCHEMA-LSR-007"
+        },
+        {
+          "path": "/nsw/leaking-shower-repairs-parramatta",
+          "newRecordId": "SCHEMA-LSR-008"
+        },
+        {
+          "path": "/nsw/leaking-shower-repairs-lidcombe",
+          "newRecordId": "SCHEMA-LSR-009"
+        },
+        {
+          "path": "/leaking-shower-base-repairs",
+          "newRecordId": "SCHEMA-LSR-010"
+        },
+        {
+          "path": "/bathroom-leak-repairs",
+          "newRecordId": "SCHEMA-LSR-011"
+        },
+        {
+          "path": "/tile-grouting",
+          "newRecordId": "SCHEMA-LSR-012"
+        },
+        {
+          "path": "/bathroom-grouting",
+          "newRecordId": "SCHEMA-LSR-013"
+        },
+        {
+          "path": "/grout-repair",
+          "newRecordId": "SCHEMA-LSR-014"
+        },
+        {
+          "path": "/waterproofing",
+          "newRecordId": "SCHEMA-LSR-015"
+        },
+        {
+          "path": "/bathroom-waterproofing",
+          "newRecordId": "SCHEMA-LSR-016"
+        },
+        {
+          "path": "/shower-waterproofing",
+          "newRecordId": "SCHEMA-LSR-017"
+        },
+        {
+          "path": "/leaking-balcony-repairs",
+          "newRecordId": "SCHEMA-LSR-018"
+        },
+        {
+          "path": "/balcony-waterproofing",
+          "newRecordId": "SCHEMA-LSR-019"
+        },
+        {
+          "path": "/water-leak-detection",
+          "newRecordId": "SCHEMA-LSR-020"
+        },
+        {
+          "path": "/services",
+          "newRecordId": "SCHEMA-LSR-021"
+        },
+        {
+          "path": "/areas-we-serve",
+          "newRecordId": "SCHEMA-LSR-022"
+        },
+        {
+          "path": "/nsw/leaking-shower-repairs-inner-west",
+          "newRecordId": "SCHEMA-LSR-023"
+        },
+        {
+          "path": "/nsw/leaking-shower-repairs-northern-beaches",
+          "newRecordId": "SCHEMA-LSR-024"
+        },
+        {
+          "path": "/nsw/leaking-shower-repairs-sutherland-shire",
+          "newRecordId": "SCHEMA-LSR-025"
+        },
+        {
+          "path": "/nsw/leaking-shower-repairs-the-hills-shire",
+          "newRecordId": "SCHEMA-LSR-026"
+        },
+        {
+          "path": "/nsw/leaking-shower-repairs-canterbury-bankstown",
+          "newRecordId": "SCHEMA-LSR-027"
+        },
+        {
+          "path": "/nsw/leaking-shower-repairs-ku-ring-gai",
+          "newRecordId": "SCHEMA-LSR-028"
+        },
+        {
+          "path": "/nsw/leaking-shower-repairs-north-sydney",
+          "newRecordId": "SCHEMA-LSR-029"
+        },
+        {
+          "path": "/nsw/leaking-shower-repairs-georges-river",
+          "newRecordId": "SCHEMA-LSR-030"
+        },
+        {
+          "path": "/nsw/leaking-shower-repairs-bayside",
+          "newRecordId": "SCHEMA-LSR-031"
+        },
+        {
+          "path": "/nsw/leaking-shower-repairs-cumberland",
+          "newRecordId": "SCHEMA-LSR-032"
+        },
+        {
+          "path": "/nsw/leaking-shower-repairs-alexandria",
+          "newRecordId": "SCHEMA-LSR-033"
+        },
+        {
+          "path": "/nsw/leaking-shower-repairs-castle-hill",
+          "newRecordId": "SCHEMA-LSR-034"
+        },
+        {
+          "path": "/strata-leak-repairs",
+          "newRecordId": "SCHEMA-LSR-035"
+        },
+        {
+          "path": "/shower-silicone-replacement",
+          "newRecordId": "SCHEMA-LSR-036"
+        },
+        {
+          "path": "/bathroom-sealing",
+          "newRecordId": "SCHEMA-LSR-037"
+        },
+        {
+          "path": "/floor-tile-regrouting",
+          "newRecordId": "SCHEMA-LSR-038"
+        },
+        {
+          "path": "/tiling-services",
+          "newRecordId": "SCHEMA-LSR-039"
+        },
+        {
+          "path": "/bathroom-tiling",
+          "newRecordId": "SCHEMA-LSR-040"
+        },
+        {
+          "path": "/shower-tile-repairs",
+          "newRecordId": "SCHEMA-LSR-041"
+        },
+        {
+          "path": "/waterproofing-repairs",
+          "newRecordId": "SCHEMA-LSR-042"
+        },
+        {
+          "path": "/balcony-tiling",
+          "newRecordId": "SCHEMA-LSR-043"
+        },
+        {
+          "path": "/shower-leak-detection",
+          "newRecordId": "SCHEMA-LSR-044"
+        },
+        {
+          "path": "/bathroom-renovations",
+          "newRecordId": "SCHEMA-LSR-045"
+        },
+        {
+          "path": "/about-us",
+          "newRecordId": "SCHEMA-LSR-046"
+        },
+        {
+          "path": "/contact-us",
+          "newRecordId": "SCHEMA-LSR-047"
+        },
+        {
+          "path": "/blogs",
+          "newRecordId": "SCHEMA-LSR-048"
+        },
+        {
+          "path": "/leaking-shower-repair-cost",
+          "newRecordId": "SCHEMA-LSR-049"
+        },
+        {
+          "path": "/shower-regrouting-cost",
+          "newRecordId": "SCHEMA-LSR-050"
+        },
+        {
+          "path": "/shower-resealing-cost",
+          "newRecordId": "SCHEMA-LSR-051"
+        },
+        {
+          "path": "/bathroom-waterproofing-cost",
+          "newRecordId": "SCHEMA-LSR-052"
+        },
+        {
+          "path": "/leak-detection-cost",
+          "newRecordId": "SCHEMA-LSR-053"
+        },
+        {
+          "path": "/waterproofing-certificate-nsw",
+          "newRecordId": "SCHEMA-LSR-054"
+        },
+        {
+          "path": "/can-you-waterproof-over-tiles",
+          "newRecordId": "SCHEMA-LSR-055"
+        },
+        {
+          "path": "/how-to-reseal-a-shower",
+          "newRecordId": "SCHEMA-LSR-056"
+        },
+        {
+          "path": "/how-to-regrout-shower-tiles",
+          "newRecordId": "SCHEMA-LSR-057"
+        },
+        {
+          "path": "/remove-mould-from-shower-silicone",
+          "newRecordId": "SCHEMA-LSR-058"
+        },
+        {
+          "path": "/waterproofing-membrane-types",
+          "newRecordId": "SCHEMA-LSR-059"
+        },
+        {
+          "path": "/leaking-shower-in-strata-who-pays",
+          "newRecordId": "SCHEMA-LSR-060"
+        },
+        {
+          "path": "/why-is-your-shower-base-leaking-under-the-floor-tiles",
+          "newRecordId": "SCHEMA-LSR-061"
+        },
+        {
+          "path": "/how-urgent-is-a-small-leak-in-the-shower-wall",
+          "newRecordId": "SCHEMA-LSR-062"
+        },
+        {
+          "path": "/fixing-a-leaky-shower-faucet",
+          "newRecordId": "SCHEMA-LSR-063"
+        },
+        {
+          "path": "/how-do-i-know-if-i-need-to-regrout-my-shower",
+          "newRecordId": "SCHEMA-LSR-064"
+        },
+        {
+          "path": "/what-causes-cracked-grout-in-bathroom-tiles",
+          "newRecordId": "SCHEMA-LSR-065"
+        },
+        {
+          "path": "/does-waterproofing-really-matter-in-a-bathroom",
+          "newRecordId": "SCHEMA-LSR-066"
+        },
+        {
+          "path": "/early-signs-your-bathroom-waterproofing-is-failing-before-major-damage-shows-up",
+          "newRecordId": "SCHEMA-LSR-067"
+        },
+        {
+          "path": "/early-signs-your-balcony-waterproofing-is-failing-before-you-see-leaks-indoors",
+          "newRecordId": "SCHEMA-LSR-068"
+        },
+        {
+          "path": "/which-balcony-designs-minimise-water-leaks",
+          "newRecordId": "SCHEMA-LSR-069"
+        },
+        {
+          "path": "/how-to-check-your-shower-for-hidden-leaks-without-removing-tiles",
+          "newRecordId": "SCHEMA-LSR-070"
+        },
+        {
+          "path": "/why-your-2026-bathroom-reno-should-start-with-a-leak-inspection",
+          "newRecordId": "SCHEMA-LSR-071"
+        },
+        {
+          "path": "/why-so-many-sydney-showers-are-leaking-in-2026-and-the-fixes-that-last",
+          "newRecordId": "SCHEMA-LSR-072"
+        },
+        {
+          "path": "/how-to-tell-if-my-bathroom-needs-a-makeover",
+          "newRecordId": "SCHEMA-LSR-073"
+        },
+        {
+          "path": "/nsw/leaking-shower-repairs-hawkesbury",
+          "newRecordId": "SCHEMA-LSR-074"
+        },
+        {
+          "path": "/nsw/leaking-shower-repairs-blacktown",
+          "newRecordId": "SCHEMA-LSR-075"
+        },
+        {
+          "path": "/nsw/leaking-shower-repairs-penrith",
+          "newRecordId": "SCHEMA-LSR-076"
+        },
+        {
+          "path": "/nsw/leaking-shower-repairs-liverpool",
+          "newRecordId": "SCHEMA-LSR-077"
+        },
+        {
+          "path": "/nsw/leaking-shower-repairs-fairfield",
+          "newRecordId": "SCHEMA-LSR-078"
+        },
+        {
+          "path": "/nsw/leaking-shower-repairs-campbelltown",
+          "newRecordId": "SCHEMA-LSR-079"
+        },
+        {
+          "path": "/nsw/leaking-shower-repairs-camden",
+          "newRecordId": "SCHEMA-LSR-080"
+        },
+        {
+          "path": "/nsw/leaking-shower-repairs-hornsby",
+          "newRecordId": "SCHEMA-LSR-081"
+        },
+        {
+          "path": "/nsw/leaking-shower-repairs-ryde",
+          "newRecordId": "SCHEMA-LSR-082"
+        },
+        {
+          "path": "/nsw/leaking-shower-repairs-canada-bay",
+          "newRecordId": "SCHEMA-LSR-083"
+        },
+        {
+          "path": "/nsw/leaking-shower-repairs-willoughby",
+          "newRecordId": "SCHEMA-LSR-084"
+        },
+        {
+          "path": "/nsw/leaking-shower-repairs-randwick",
+          "newRecordId": "SCHEMA-LSR-085"
+        },
+        {
+          "path": "/nsw/leaking-shower-repairs-waverley",
+          "newRecordId": "SCHEMA-LSR-086"
+        },
+        {
+          "path": "/nsw/leaking-shower-repairs-woollahra",
+          "newRecordId": "SCHEMA-LSR-087"
+        },
+        {
+          "path": "/nsw/leaking-shower-repairs-mosman",
+          "newRecordId": "SCHEMA-LSR-088"
+        },
+        {
+          "path": "/nsw/leaking-shower-repairs-lane-cove",
+          "newRecordId": "SCHEMA-LSR-089"
+        },
+        {
+          "path": "/nsw/leaking-shower-repairs-hunters-hill",
+          "newRecordId": "SCHEMA-LSR-090"
+        },
+        {
+          "path": "/nsw/leaking-shower-repairs-burwood",
+          "newRecordId": "SCHEMA-LSR-091"
+        },
+        {
+          "path": "/nsw/leaking-shower-repairs-strathfield",
+          "newRecordId": "SCHEMA-LSR-092"
+        },
+        {
+          "path": "/balcony-regrouting-sealing",
+          "newRecordId": "SCHEMA-LSR-093"
+        },
+        {
+          "path": "/thank-you",
+          "newRecordId": "SCHEMA-LSR-094"
+        },
+        {
+          "path": "/privacy-policy",
+          "newRecordId": "SCHEMA-LSR-095"
+        },
+        {
+          "path": "/terms-conditions",
+          "newRecordId": "SCHEMA-LSR-096"
+        },
+        {
+          "path": "/shower-screen-leak-repairs",
+          "newRecordId": "SCHEMA-LSR-097"
+        },
+        {
+          "path": "/epoxy-grouting",
+          "newRecordId": "SCHEMA-LSR-098"
+        },
+        {
+          "path": "/grout-sealing",
+          "newRecordId": "SCHEMA-LSR-099"
+        },
+        {
+          "path": "/drummy-tile-repairs",
+          "newRecordId": "SCHEMA-LSR-100"
+        },
+        {
+          "path": "/thermal-imaging-leak-detection",
+          "newRecordId": "SCHEMA-LSR-101"
+        }
+      ]
+    }
+  ]
+}
