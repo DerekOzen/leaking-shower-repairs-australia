@@ -799,8 +799,10 @@
     "status": "published",
     "createdAt": "2026-12-08T20:28:21.480Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-08T20:28:40.559Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-08T22:28:16.208Z",
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/wall-floor-junction-new-silicone-wide.webp",
+    "featuredImageAlt": "New silicone along the junction where light wall tiles meet a dark tiled floor"
   },
   {
     "id": "pg-60",
