@@ -1219,8 +1219,10 @@
     "status": "published",
     "createdAt": "2026-12-08T20:36:02.453Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-08T20:36:42.663Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-08T22:27:32.545Z",
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/grey-shower-floor-corner-square.webp",
+    "featuredImageAlt": "Grey tiled shower floor with fresh grout and silicone"
   },
   {
     "id": "pg-103",
