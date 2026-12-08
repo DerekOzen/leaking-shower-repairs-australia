@@ -487,8 +487,10 @@
     "status": "published",
     "createdAt": "2026-12-08T20:26:41.630Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-08T20:28:40.559Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-08T22:20:51.878Z",
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/finished-shower-grey-tiles-square.webp",
+    "featuredImageAlt": "Finished shower with grey stone-look tiles and a rail shower"
   },
   {
     "id": "pg-43",
