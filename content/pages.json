@@ -340,16 +340,17 @@
     "id": "pg-22",
     "path": "/thank-you",
     "type": "page",
-    "title": "Lsr Thank You Body Inline",
+    "title": "Thank You",
     "seoTitle": "Lsr Thank You Body Inline",
     "seoDescription": "",
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-08T01:15:25.590Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-08T01:15:25.590Z",
-    "updatedBy": "joshua"
+    "updatedAt": "2026-12-08T01:16:07.770Z",
+    "updatedBy": "joshua",
+    "noindex": true
   }
 ]
