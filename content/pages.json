@@ -1055,8 +1055,10 @@
     "status": "published",
     "createdAt": "2026-12-08T20:30:58.008Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-08T20:40:28.597Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-08T22:24:59.877Z",
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/older-home-shower-floor-sealed-hob.webp",
+    "featuredImageAlt": "Shower floor in an older home with the hob sealed"
   },
   {
     "id": "pg-94",
