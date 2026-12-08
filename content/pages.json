@@ -215,8 +215,10 @@
     "status": "published",
     "createdAt": "2026-12-07T23:51:52.450Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-07T23:52:04.398Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-08T22:20:24.922Z",
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/membrane-coat-bathroom-floor.webp",
+    "featuredImageAlt": "Membrane coat across a bathroom floor and lower walls"
   },
   {
     "id": "pg-14",
