@@ -269,8 +269,10 @@
     "status": "published",
     "createdAt": "2026-12-07T23:51:52.450Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-07T23:52:04.398Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-08T22:22:56.891Z",
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/shower-floor-sealed-hob-brown-tiles.webp",
+    "featuredImageAlt": "Shower floor with the hob and floor edges sealed"
   },
   {
     "id": "pg-17",
