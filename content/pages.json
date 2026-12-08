@@ -1328,8 +1328,10 @@
     "status": "published",
     "createdAt": "2026-12-08T21:15:46.675Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-08T21:29:49.288Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-08T22:23:24.488Z",
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/terracotta-shower-floor-sealed-edges.webp",
+    "featuredImageAlt": "Terracotta shower floor with sealed edges"
   },
   {
     "id": "pg-110",
