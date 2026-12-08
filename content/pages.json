@@ -1346,8 +1346,10 @@
     "status": "published",
     "createdAt": "2026-12-08T21:15:46.675Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-08T21:29:49.288Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-08T22:24:09.002Z",
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/renovated-bathroom-toilet-vanity.webp",
+    "featuredImageAlt": "Renovated bathroom with a timber vanity and toilet"
   },
   {
     "id": "pg-111",
