@@ -1706,7 +1706,7 @@
   },
   {
     "id": "pg-107",
-    "path": "/areas-we-serve-2",
+    "path": "/areas-we-serve",
     "type": "location",
     "title": "Areas We Serve | Leaking Shower Repairs Across Sydney",
     "seoTitle": "Areas We Serve | Leaking Shower Repairs Across Sydney",
@@ -1714,10 +1714,10 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-08T21:15:46.675Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-08T21:15:46.675Z",
+    "updatedAt": "2026-12-08T21:17:06.744Z",
     "updatedBy": "derek"
   },
   {
