@@ -1438,8 +1438,10 @@
     "status": "published",
     "createdAt": "2026-12-08T21:15:46.675Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-08T21:29:49.288Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-08T22:25:21.428Z",
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/beige-shower-floor-tiled-hob.webp",
+    "featuredImageAlt": "Beige tiled shower floor with a hob"
   },
   {
     "id": "pg-116",
