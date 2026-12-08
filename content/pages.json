@@ -693,8 +693,10 @@
     "status": "published",
     "createdAt": "2026-12-08T20:28:21.480Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-08T20:28:40.559Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-08T22:22:42.753Z",
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/red-dye-test-shower-floor-wide.webp",
+    "featuredImageAlt": "Shower floor holding red tracing dye during a leak test"
   },
   {
     "id": "pg-55",
