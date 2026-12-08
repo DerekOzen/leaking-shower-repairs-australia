@@ -537,8 +537,10 @@
     "status": "published",
     "createdAt": "2026-12-08T20:26:41.630Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-08T20:28:40.559Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-08T22:27:54.288Z",
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/yellow-dye-test-shower-recess.webp",
+    "featuredImageAlt": "Yellow tracing dye in a shower recess during a leak test"
   },
   {
     "id": "pg-45",
