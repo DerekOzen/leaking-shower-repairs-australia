@@ -31,8 +31,10 @@
     "status": "published",
     "createdAt": "2026-12-07T23:35:51.325Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-07T23:36:06.955Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-08T22:19:15.996Z",
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/dye-test-shower-floor.webp",
+    "featuredImageAlt": "Yellow tracing dye on a shower floor during a leak test"
   },
   {
     "id": "pg-3",
