@@ -505,8 +505,10 @@
     "status": "published",
     "createdAt": "2026-12-08T20:26:41.630Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-08T20:28:40.559Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-08T22:21:38.619Z",
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/brown-floor-tiles-regrouted-top-view.webp",
+    "featuredImageAlt": "Floor tiles regrouted with light grout, seen from above"
   },
   {
     "id": "pg-44",
