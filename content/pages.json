@@ -1081,8 +1081,10 @@
     "status": "published",
     "createdAt": "2026-12-08T20:36:02.453Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-08T20:39:48.401Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-08T22:19:29.110Z",
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/balcony-membrane-strip-drain.webp",
+    "featuredImageAlt": "Balcony membrane with a strip drain set in before tiling"
   },
   {
     "id": "pg-99",
