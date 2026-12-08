@@ -907,8 +907,10 @@
     "status": "published",
     "createdAt": "2026-12-08T20:29:36.154Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-08T20:29:50.501Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-08T22:22:07.372Z",
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/thermal-camera-damp-patch-wide.webp",
+    "featuredImageAlt": "Thermal camera screen showing a cooler, damp patch on a wall"
   },
   {
     "id": "pg-68",
