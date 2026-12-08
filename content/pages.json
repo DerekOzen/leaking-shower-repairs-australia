@@ -1364,8 +1364,10 @@
     "status": "published",
     "createdAt": "2026-12-08T21:15:46.675Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-08T21:29:49.288Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-08T22:24:16.852Z",
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/renovated-bathroom-vanity-second-view.webp",
+    "featuredImageAlt": "Renovated bathroom vanity with a round mirror"
   },
   {
     "id": "pg-112",
