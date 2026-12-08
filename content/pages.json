@@ -1310,8 +1310,10 @@
     "status": "published",
     "createdAt": "2026-12-08T21:15:46.675Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-08T21:17:47.857Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-08T22:23:17.520Z",
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/screed-laid-shower-base.webp",
+    "featuredImageAlt": "Screed laid in a shower base before waterproofing"
   },
   {
     "id": "pg-109",
