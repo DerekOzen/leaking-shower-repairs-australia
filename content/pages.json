@@ -1682,8 +1682,10 @@
     "status": "published",
     "createdAt": "2026-12-08T21:16:18.116Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-08T21:29:49.288Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-08T22:25:28.730Z",
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/older-shower-hob-second-angle.webp",
+    "featuredImageAlt": "Older shower recess with a tiled hob"
   },
   {
     "id": "pg-130",
