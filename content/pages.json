@@ -641,8 +641,10 @@
     "status": "published",
     "createdAt": "2026-12-08T20:26:41.630Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-08T20:28:40.559Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-08T22:30:18.003Z",
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/membrane-shower-walls-taps.webp",
+    "featuredImageAlt": "Membrane applied to shower walls and floor around the tap penetrations"
   },
   {
     "id": "pg-50",
