@@ -103,8 +103,10 @@
     "status": "published",
     "createdAt": "2026-12-07T23:35:51.325Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-07T23:36:06.955Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-08T22:28:02.079Z",
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/regrouted-shower-floor-grey-tiles.webp",
+    "featuredImageAlt": "Grey shower floor tiles with new grout lines and sealed edges"
   },
   {
     "id": "pg-7",
