@@ -1125,8 +1125,10 @@
     "status": "published",
     "createdAt": "2026-12-08T20:36:02.453Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-08T20:40:59.929Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-08T22:21:05.267Z",
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/shower-floor-tiles-relaid-square.webp",
+    "featuredImageAlt": "Shower floor tiles relaid with spacers before grouting"
   },
   {
     "id": "pg-100",
