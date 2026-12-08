@@ -715,8 +715,10 @@
     "status": "published",
     "createdAt": "2026-12-08T20:28:21.480Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-08T20:28:40.559Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-08T22:23:04.669Z",
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/dark-shower-floor-white-walls-wide.webp",
+    "featuredImageAlt": "Dark tiled shower floor between white walls"
   },
   {
     "id": "pg-56",
