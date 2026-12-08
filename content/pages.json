@@ -1226,8 +1226,10 @@
     "status": "published",
     "createdAt": "2026-12-08T21:15:46.675Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-08T21:17:06.744Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-08T22:19:22.284Z",
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/technician-balcony-membrane-square.webp",
+    "featuredImageAlt": "Technician applying waterproofing membrane on a Sydney balcony"
   },
   {
     "id": "pg-108",
