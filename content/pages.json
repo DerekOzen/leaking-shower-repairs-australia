@@ -449,8 +449,10 @@
     "status": "published",
     "createdAt": "2026-12-08T20:26:41.630Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-08T20:28:40.559Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-08T22:20:16.846Z",
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/bathroom-terrazzo-floor-white-walls.webp",
+    "featuredImageAlt": "Bathroom tiled with a terrazzo-look floor and white textured wall tiles"
   },
   {
     "id": "pg-41",
