@@ -1602,8 +1602,10 @@
     "status": "published",
     "createdAt": "2026-12-08T21:16:18.116Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-08T21:29:49.288Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-08T22:24:30.998Z",
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/small-mosaic-shower-floor.webp",
+    "featuredImageAlt": "Shower floor laid in small mosaic tiles"
   },
   {
     "id": "pg-126",
