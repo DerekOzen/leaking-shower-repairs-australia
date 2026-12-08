@@ -1420,8 +1420,10 @@
     "status": "published",
     "createdAt": "2026-12-08T21:15:46.675Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-08T21:29:49.288Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-08T22:25:14.560Z",
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/older-bathroom-octagon-wall-tiles.webp",
+    "featuredImageAlt": "Shower floor in an older bathroom with octagon patterned wall tiles"
   },
   {
     "id": "pg-115",
