@@ -1560,7 +1560,7 @@
   },
   {
     "id": "pg-98",
-    "path": "/balcony-regrouting-sealing-2",
+    "path": "/balcony-regrouting-sealing",
     "type": "page",
     "title": "Balcony Sealing Sydney | Regrouting and Resealing",
     "seoTitle": "Balcony Sealing Sydney | Regrouting and Resealing",
@@ -1568,10 +1568,10 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-08T20:36:02.453Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-08T20:36:02.453Z",
+    "updatedAt": "2026-12-08T20:39:48.401Z",
     "updatedBy": "derek"
   },
   {
