@@ -577,8 +577,10 @@
     "status": "published",
     "createdAt": "2026-12-08T20:26:41.630Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-08T20:28:40.559Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-08T22:28:44.348Z",
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/dark-shower-floor-retiled-feature-strip.webp",
+    "featuredImageAlt": "Shower retiled in dark floor tiles with a feature strip on the wall"
   },
   {
     "id": "pg-47",
