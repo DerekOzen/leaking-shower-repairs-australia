@@ -1496,8 +1496,10 @@
     "status": "published",
     "createdAt": "2026-12-08T21:15:46.675Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-08T21:29:49.288Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-08T22:26:48.803Z",
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/tiled-shower-bench-window.webp",
+    "featuredImageAlt": "Tiled shower with a bench seat beside a window"
   },
   {
     "id": "pg-119",
