@@ -1702,8 +1702,10 @@
     "status": "published",
     "createdAt": "2026-12-08T21:16:18.116Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-08T21:29:49.288Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-08T22:25:43.390Z",
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/large-format-shower-floor-strip-drain.webp",
+    "featuredImageAlt": "Large format shower floor tiles with a strip drain"
   },
   {
     "id": "pg-131",
