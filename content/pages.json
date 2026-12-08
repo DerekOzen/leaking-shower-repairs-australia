@@ -889,8 +889,10 @@
     "status": "published",
     "createdAt": "2026-12-08T20:29:36.154Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-08T20:29:50.501Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-08T22:22:00.153Z",
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/dark-floor-light-walls-new-grout-wide.webp",
+    "featuredImageAlt": "Dark floor tiles and light wall tiles in a shower with fresh grout lines"
   },
   {
     "id": "pg-67",
