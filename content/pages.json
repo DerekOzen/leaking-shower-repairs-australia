@@ -197,8 +197,10 @@
     "status": "published",
     "createdAt": "2026-12-07T23:51:52.450Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-07T23:52:04.398Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-08T22:19:55.781Z",
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/wet-underlay-bathroom-doorway.webp",
+    "featuredImageAlt": "Carpet lifted at a bathroom doorway showing wet underlay, with a thermal camera beside it"
   },
   {
     "id": "pg-13",
