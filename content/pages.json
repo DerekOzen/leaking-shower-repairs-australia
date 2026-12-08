@@ -1671,7 +1671,7 @@
   },
   {
     "id": "pg-105",
-    "path": "/thank-you-3",
+    "path": "/thank-you",
     "type": "page",
     "title": "Thank You | Leaking Shower Repairs",
     "seoTitle": "Thank You | Leaking Shower Repairs",
@@ -1679,10 +1679,10 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-08T20:36:02.453Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-08T20:36:02.453Z",
+    "updatedAt": "2026-12-08T20:38:41.545Z",
     "updatedBy": "derek"
   },
   {
