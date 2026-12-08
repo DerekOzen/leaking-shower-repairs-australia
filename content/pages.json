@@ -389,8 +389,10 @@
     "status": "published",
     "createdAt": "2026-12-08T20:26:41.630Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-08T20:28:40.559Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-08T22:19:35.805Z",
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/tiled-balcony-strip-drain-square.webp",
+    "featuredImageAlt": "Tiled balcony with a strip drain and upturned edges"
   },
   {
     "id": "pg-38",
